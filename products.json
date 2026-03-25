@@ -1,0 +1,42 @@
+[
+  {
+    "ID": 1,
+    "Ad": "Kişi Köynəyi",
+    "Kateqoriya": "Geyim",
+    "Qiymət (AZN)": 45.00,
+    "Rənglər": "Ağ, Mavi, Qara, Boz",
+    "Ölçülər": "S, M, L, XL, XXL",
+    "Stok": 50,
+    "Təsvir": "100% pambıq, klassik kəsim, ofis və gündəlik üçün ideal"
+  },
+  {
+    "ID": 2,
+    "Ad": "Qadın Elbisəsi",
+    "Kateqoriya": "Geyim",
+    "Qiymət (AZN)": 89.99,
+    "Rənglər": "Qırmızı, Qara, Yaşıl, Bənövşəyi",
+    "Ölçülər": "XS, S, M, L, XL",
+    "Stok": 30,
+    "Təsvir": "Şifon material, yaz-yay kolleksiyası, rəsmi mərasim üçün"
+  },
+  {
+    "ID": 3,
+    "Ad": "Ağ Krossovka",
+    "Kateqoriya": "Ayaqqabı",
+    "Qiymət (AZN)": 120.00,
+    "Rənglər": "Ağ, Qara, Bej",
+    "Ölçülər": "36, 37, 38, 39, 40, 41, 42, 43, 44",
+    "Stok": 25,
+    "Təsvir": "Yüngül və rahat, gündəlik istifadə üçün"
+  },
+  {
+    "ID": 4,
+    "Ad": "Dəri Çanta",
+    "Kateqoriya": "Aksesuar",
+    "Qiymət (AZN)": 199.00,
+    "Rənglər": "Qara, Qəhvəyi, Bej, Bordo",
+    "Ölçülər": "Standart (30x25cm)",
+    "Stok": 15,
+    "Təsvir": "Əsl dəri, çoxlu cib, iş və gündəlik üçün uyğun"
+  }
+]
