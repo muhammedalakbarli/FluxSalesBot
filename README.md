@@ -21,15 +21,15 @@ pip install -r requirements.txt
 ```
 
 ### 2. Token-ləri əlavə et
-`bot.py` faylında bu sətirləri dəyişdirin:
-```python
-TELEGRAM_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"   # @BotFather-dən al
-ANTHROPIC_API_KEY = "YOUR_ANTHROPIC_API_KEY" # console.anthropic.com
-```
-Və ya mühit dəyişənləri ilə:
+Token-ləri koda yazmayın. `.env.example` faylını `.env` adı ilə kopyalayıb doldurun
+(`.env` git-ə düşmür, bot onu `python-dotenv` ilə avtomatik oxuyur):
 ```bash
-export TELEGRAM_TOKEN="..."
-export ANTHROPIC_API_KEY="..."
+cp .env.example .env
+```
+```env
+TELEGRAM_TOKEN=...      # @BotFather-dən al
+ANTHROPIC_API_KEY=...   # console.anthropic.com
+SPREADSHEET_ID=...      # SETUP_GOOGLE_SHEETS.md-ə bax
 ```
 
 ### 3. Botu işə sal
