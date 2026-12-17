@@ -23,7 +23,7 @@
    ```
    https://docs.google.com/spreadsheets/d/BURADAN_KOPIALA/edit
    ```
-4. `bot.py`-da `SPREADSHEET_ID = "..."` sətrinə yapışdırın
+4. `.env` faylında `SPREADSHEET_ID=...` sətrinə yapışdırın
 
 ## Addım 4 — Paylaşma
 
